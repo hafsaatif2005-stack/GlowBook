@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="GlowBook.Tests/GlowBook.Tests.csproj" Id="114db80c-a5cd-4ae0-8964-efddc18c36c4" />
+  <Project Path="glowbook/glowbook.csproj" />
+</Solution>
