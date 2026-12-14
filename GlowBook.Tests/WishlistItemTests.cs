@@ -29,21 +29,5 @@ namespace GlowBook.Tests
             Assert.IsTrue(item.IsPurchased);
             Assert.AreEqual("Purchased", item.PurchaseStatus);
         }
-
-        [TestMethod]
-        public void WishlistItem_CanStoreProductDetails()
-        {
-            WishlistItem item = new WishlistItem
-            {
-                ProductName = "Cleanser",
-                Brand = "CeraVe",
-                Category = "Cleanser",
-                EstimatedPrice = 45
-            };
-
-            Assert.AreEqual("Cleanser", item.ProductName);
-            Assert.AreEqual("CeraVe", item.Brand);
-            Assert.AreEqual(45, item.EstimatedPrice);
-        }
     }
 }

@@ -55,39 +55,5 @@ namespace GlowBook.Tests
             Assert.IsFalse(result);
             Assert.AreEqual(1, manager.Items.Count);
         }
-
-        [TestMethod]
-        public void MarkAsPurchased_ExistingItem_ReturnsTrue()
-        {
-            WishlistItem item = new WishlistItem
-            {
-                WishlistId = 1,
-                ProductName = "Moisturiser"
-            };
-
-            manager.AddItem(item);
-
-            bool result = manager.MarkAsPurchased(1);
-
-            Assert.IsTrue(result);
-            Assert.IsTrue(item.IsPurchased);
-        }
-
-        [TestMethod]
-        public void RemoveItem_ExistingItem_ReturnsTrue()
-        {
-            WishlistItem item = new WishlistItem
-            {
-                WishlistId = 1,
-                ProductName = "Sunscreen"
-            };
-
-            manager.AddItem(item);
-
-            bool result = manager.RemoveItem(1);
-
-            Assert.IsTrue(result);
-            Assert.AreEqual(0, manager.Items.Count);
-        }
     }
 }

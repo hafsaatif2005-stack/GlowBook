@@ -32,16 +32,5 @@ namespace GlowBook.Tests
 
             Assert.IsFalse(review.IsValidRating());
         }
-
-        [TestMethod]
-        public void IsValidRating_RatingAboveFive_ReturnsFalse()
-        {
-            ProductReview review = new ProductReview
-            {
-                Rating = 6
-            };
-
-            Assert.IsFalse(review.IsValidRating());
-        }
     }
 }

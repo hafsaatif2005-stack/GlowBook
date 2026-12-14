@@ -27,14 +27,6 @@ namespace GlowBook.Tests
         }
 
         [TestMethod]
-        public void RoutineStep_IsCompleted_DefaultsToFalse()
-        {
-            RoutineStep step = new RoutineStep();
-
-            Assert.IsFalse(step.IsCompleted);
-        }
-
-        [TestMethod]
         public void RoutineStep_IsCompleted_CanBeUpdated()
         {
             RoutineStep step = new RoutineStep

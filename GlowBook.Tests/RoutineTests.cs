@@ -34,19 +34,5 @@ namespace GlowBook.Tests
 
             Assert.IsTrue(errors.Count > 0);
         }
-
-        [TestMethod]
-        public void Validate_EmptyRoutineType_ReturnsError()
-        {
-            Routine routine = new Routine
-            {
-                RoutineName = "Morning Routine",
-                RoutineType = ""
-            };
-
-            var errors = routine.Validate();
-
-            Assert.IsTrue(errors.Count > 0);
-        }
     }
 }

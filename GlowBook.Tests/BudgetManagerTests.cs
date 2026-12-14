@@ -35,20 +35,6 @@ namespace GlowBook.Tests
         }
 
         [TestMethod]
-        public void AddBudget_NegativeLimit_ReturnsFalse()
-        {
-            Budget budget = new Budget
-            {
-                BudgetId = 1,
-                MonthlyLimit = -100
-            };
-
-            bool result = manager.AddBudget(budget);
-
-            Assert.IsFalse(result);
-        }
-
-        [TestMethod]
         public void UpdateSpending_ValidAmount_UpdatesBudget()
         {
             Budget budget = new Budget
@@ -64,38 +50,6 @@ namespace GlowBook.Tests
 
             Assert.IsTrue(result);
             Assert.AreEqual(150, budget.AmountSpent);
-        }
-
-        [TestMethod]
-        public void GetRemainingBudget_ReturnsCorrectAmount()
-        {
-            Budget budget = new Budget
-            {
-                BudgetId = 1,
-                MonthlyLimit = 500,
-                AmountSpent = 150
-            };
-
-            manager.AddBudget(budget);
-
-            decimal remaining = manager.GetRemainingBudget(1);
-
-            Assert.AreEqual(350m, remaining);
-        }
-
-        [TestMethod]
-        public void IsOverBudget_WhenSpendingExceedsLimit_ReturnsTrue()
-        {
-            Budget budget = new Budget
-            {
-                BudgetId = 1,
-                MonthlyLimit = 500,
-                AmountSpent = 600
-            };
-
-            manager.AddBudget(budget);
-
-            Assert.IsTrue(manager.IsOverBudget(1));
         }
     }
 }

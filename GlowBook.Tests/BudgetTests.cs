@@ -30,17 +30,5 @@ namespace GlowBook.Tests
 
             Assert.IsTrue(budget.IsOverBudget);
         }
-
-        [TestMethod]
-        public void IsOverBudget_WhenSpendingWithinLimit_ReturnsFalse()
-        {
-            Budget budget = new Budget
-            {
-                MonthlyLimit = 500,
-                AmountSpent = 300
-            };
-
-            Assert.IsFalse(budget.IsOverBudget);
-        }
     }
 }

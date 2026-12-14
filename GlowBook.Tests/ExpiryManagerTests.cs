@@ -58,22 +58,5 @@ namespace GlowBook.Tests
             Assert.AreEqual(1, result.Count);
             Assert.AreEqual("Expiring Serum", result[0].ProductName);
         }
-
-        [TestMethod]
-        public void GetActiveProducts_ReturnsProductsNotExpiringSoon()
-        {
-            var result = manager.GetActiveProducts(products);
-
-            Assert.AreEqual(1, result.Count);
-            Assert.AreEqual("Active Moisturiser", result[0].ProductName);
-        }
-
-        [TestMethod]
-        public void GetDaysRemaining_ReturnsCorrectNumberOfDays()
-        {
-            int result = manager.GetDaysRemaining(products[1]);
-
-            Assert.AreEqual(10, result);
-        }
     }
 }

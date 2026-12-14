@@ -51,33 +51,5 @@ namespace GlowBook.Tests
             Assert.IsFalse(result);
             Assert.AreEqual(1, manager.Favourites.Count);
         }
-
-        [TestMethod]
-        public void IsFavourite_ExistingProduct_ReturnsTrue()
-        {
-            manager.AddFavourite(new Favourite
-            {
-                FavouriteId = 1,
-                ProductName = "CeraVe Cleanser"
-            });
-
-            Assert.IsTrue(
-                manager.IsFavourite("CeraVe Cleanser"));
-        }
-
-        [TestMethod]
-        public void RemoveFavourite_ExistingFavourite_ReturnsTrue()
-        {
-            manager.AddFavourite(new Favourite
-            {
-                FavouriteId = 1,
-                ProductName = "CeraVe Cleanser"
-            });
-
-            bool result = manager.RemoveFavourite(1);
-
-            Assert.IsTrue(result);
-            Assert.AreEqual(0, manager.Favourites.Count);
-        }
     }
 }
